@@ -25,7 +25,10 @@ Help an online video game store understand sales behavior and customer segmentat
 - The analysis provides actionable insights for product and marketing decisions.
 
 ## 📁 Files
-- `Proyecto_Sprint_6.ipynb`: Main analysis notebook
+- readme.md: Brief summary of what is included in the project
+- requirements.txt: libraries needed to run the file .ipynb
+- .gitignore
+- video-game-sales-analysis: Jupyter Project where analysis and EDA is made.
 
 ## 👤 Author
 Aram Garcia  
